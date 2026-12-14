@@ -16,6 +16,13 @@
     <BSMLVersion>1.11.4</BSMLVersion>
     <SiraUtilVersion>3.1.8</SiraUtilVersion>
   </PropertyGroup>
+  <PropertyGroup Condition="$(Configuration) == 'Release-1.46.0' Or $(Configuration) == 'Debug-1.46.0'">
+    <GameVersion>1.46.0</GameVersion>
+
+    <BSIPAVersion>4.3.6</BSIPAVersion>
+    <BSMLVersion>1.14.2</BSMLVersion>
+    <SiraUtilVersion>3.2.1</SiraUtilVersion>
+  </PropertyGroup>
   <PropertyGroup Condition="$(Configuration) == 'Release-1.40.3' Or $(Configuration) == 'Debug-1.40.3'">
     <GameVersion>1.40.3</GameVersion>
 
