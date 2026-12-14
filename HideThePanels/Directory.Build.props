@@ -36,7 +36,7 @@
     <PluginId>HideThePanels</PluginId>
     <PluginName>HideThePanels</PluginName>
     <Authors>TheBlackParrot</Authors>
-    <Version>0.0.2+$(GameVersion)</Version>
+    <Version>0.0.2+modpack.1</Version>
     <Description>Hides unwanted panels in Beat Saber's Main Menu</Description>
     <!--<PluginIcon></PluginIcon>-->
     <ProjectSource>https://github.com/TheBlackParrot/HideThePanels</ProjectSource>
